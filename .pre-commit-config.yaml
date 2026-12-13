@@ -41,7 +41,7 @@ repos:
   # Formatters: hooks that re-write Python, TOML, YAML, and Markdown files
   ########################################################################################
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       - id: ruff
         args: [--fix, --exit-non-zero-on-fix]
@@ -83,7 +83,7 @@ repos:
 
   # Lint Dockerfiles for errors and to ensure best practices
   - repo: https://github.com/AleksaC/hadolint-py
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       - id: hadolint
 
